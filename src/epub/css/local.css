@@ -7,6 +7,11 @@ footer{
 	text-align: right;
 }
 
+p + [epub|type~="z3998:diary-entry"],
+[epub|type~="z3998:diary-entry"] + [epub|type~="z3998:diary-entry"]{
+	margin-top: 1em;
+}
+
 [epub|type~="z3998:signature"]{
 	font-variant: small-caps;
 }
